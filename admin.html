@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin | E-Voting OSIS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="admin">
+    <main class="container admin-page">
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <p class="eyebrow">Administrator</p>
+            <h1>Election management</h1>
+          </div>
+          <a class="button button--ghost" href="index.html">Back to vote</a>
+        </div>
+
+        <form id="admin-login-form" class="auth-form admin-login">
+          <label for="admin-username">Username</label>
+          <input id="admin-username" type="text" value="admin" required />
+          <label for="admin-password">Password</label>
+          <input id="admin-password" type="password" value="admin123" required />
+          <button type="submit" class="button button--primary">Login</button>
+        </form>
+
+        <div id="admin-dashboard" class="hidden">
+          <form id="add-candidate-form" class="auth-form">
+            <label for="candidate-name">Add candidate</label>
+            <input id="candidate-name" type="text" placeholder="Candidate name" required />
+            <button type="submit" class="button button--primary">Add candidate</button>
+          </form>
+
+          <div class="admin-actions">
+            <button id="reset-votes-btn" class="button button--ghost">Reset all votes</button>
+            <button id="logout-admin-btn" class="button button--ghost">Logout</button>
+          </div>
+
+          <div id="admin-results" class="results-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="firebase.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

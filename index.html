@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Voting OSIS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="vote">
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Student election portal</p>
+        <h1>Cast your vote securely and easily.</h1>
+        <p>Choose your preferred candidate and help shape the next student leadership team.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="login.html">Go to voting</a>
+          <a class="button button--ghost" href="admin.html">Admin panel</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <p class="eyebrow">Live ballot</p>
+            <h2>Choose a candidate</h2>
+          </div>
+          <button id="logout-btn" class="button button--ghost">Logout</button>
+        </div>
+        <div id="welcome-message" class="welcome"></div>
+        <div id="candidate-list" class="candidate-list"></div>
+      </section>
+
+      <section class="card card--results">
+        <div class="card__header">
+          <div>
+            <p class="eyebrow">Current results</p>
+            <h2>Vote tally</h2>
+          </div>
+        </div>
+        <div id="results-list" class="results-list"></div>
+      </section>
+    </main>
+
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
